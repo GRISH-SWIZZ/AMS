@@ -1,0 +1,25 @@
+.auth-container {
+  max-width: 360px;
+  margin: 80px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.role-switch {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.role-switch button {
+  width: 48%;
+  background: #e0e0e0;
+  color: black;
+}
+
+.role-switch button:hover {
+  background: #ccc;
+}
